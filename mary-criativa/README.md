@@ -62,8 +62,12 @@ Para mudar o tema ou os dados de exemplo, edite `gerar_pack.py` (cores, `NOME`, 
 
 ## Site de identidade visual para festas infantis
 
-Fica em `identidade/index.html` (abre em `/identidade/`). Fundo off-white com detalhes em rosa e lilás, com as fontes da marca (Playfair Display, Pinyon Script e Jost). Tem: topo, a dor (sem identidade x com identidade), as peças da identidade, exemplos, pacotes, como funciona, dúvidas e chamada final pro WhatsApp.
+Fica em `identidade/index.html` (abre em `/identidade/`). Estrutura inspirada no site de referência (topo com projeto em destaque, "por dentro de uma identidade", projetos, mascotinhos, pacotes e como funciona), em off-white com rosa e lilás e com as artes da Mary em `identidade/img/`.
+
+Tudo se edita no fim do arquivo:
 
 - `CONFIG`: WhatsApp e Instagram.
-- `PACOTES`: nomes, itens e preços. Com `preco: "340"` aparece "a partir de R$340,00". Com `preco: ""` o pacote fica sem preço e o botão vira "Pedir orçamento".
-- `EXEMPLOS`: cores e elementos das identidades de exemplo.
+- `PROJETOS`: cada festa (nome, tema, cores, texto e as peças com as imagens). Cada projeto abre numa página própria dentro do site. O campo `pacote` é opcional (ex.: "Pacote Encanto").
+- `DESTAQUE` e `MASCOTES`: imagens da seção "Por dentro de uma identidade" e dos mascotinhos.
+- `PACOTES`: com `preco: "340"` aparece "a partir de R$ 340". Vazio não mostra preço e o botão vira "Pedir orçamento".
+- `PASSOS`: o passo a passo de como funciona.
