@@ -59,3 +59,11 @@ Fica em `pack-festa/`.
 Para vender a versão "Faça você mesma": no Canva, Criar design > Importar arquivo > escolha o `.pptx`. Depois em Compartilhar > Link de modelo, e esse link é o que a cliente recebe. Os textos ficam editáveis e as fontes (Great Vibes, Cormorant Garamond, Montserrat) existem no Canva grátis.
 
 Para mudar o tema ou os dados de exemplo, edite `gerar_pack.py` (cores, `NOME`, `IDADE`, `TEMA`) e rode `python3 gerar_pack.py`. As prévias saem convertendo os `.pptx` em PDF (LibreOffice) e depois em imagem.
+
+## Site de identidade visual para festas infantis
+
+Fica em `identidade/index.html` (abre em `/identidade/`). Fundo off-white com detalhes em rosa e lilás, com as fontes da marca (Playfair Display, Pinyon Script e Jost). Tem: topo, a dor (sem identidade x com identidade), as peças da identidade, exemplos, pacotes, como funciona, dúvidas e chamada final pro WhatsApp.
+
+- `CONFIG`: WhatsApp e Instagram.
+- `PACOTES`: nomes, itens e preços. Com `preco: "340"` aparece "a partir de R$340,00". Com `preco: ""` o pacote fica sem preço e o botão vira "Pedir orçamento".
+- `EXEMPLOS`: cores e elementos das identidades de exemplo.
