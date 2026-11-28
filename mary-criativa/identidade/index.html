@@ -1,43 +1,29 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mary Criativa | Identidade visual para festas infantis</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><title>Mary Criativa | Identidade visual para festas infantis</title>
 <meta name="description" content="Identidade visual exclusiva para festas infantis: brasão, logotipo, monograma, mascotinho, estampas e papelaria criados para a festa do seu filho.">
-<meta name="theme-color" content="#FBF6F0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap">
-<style>
-/* Off-white com detalhes em rosa e lilás */
+<style id="site-vars">:root{--bg:#FBF6F0;--ink:#4A2A22;--rosa:#E58BB0;--rosa-deep:#C95A80;--lilas:#B58BD9;--lilas-deep:#7E57AE}</style>
+<style id="site-css">
+/* Off-white com detalhes em rosa e lilás. As cores principais vêm do painel de edição. */
 :root{
   color-scheme: light;
-  --bg:#FBF6F0;
-  --bg-2:#F6EDE6;
-  --card:#FFFFFF;
-  --ink:#4A2A22;
-  --ink-soft:#7A6058;
-  --rosa:#E58BB0;
-  --rosa-deep:#C95A80;
-  --rosa-soft:#F9DCE6;
-  --rosa-mist:#FDF1F5;
-  --lilas:#B58BD9;
-  --lilas-deep:#7E57AE;
-  --lilas-soft:#ECE1F7;
-  --lilas-mist:#F6F0FC;
-  --line:rgba(74,42,34,.10);
+  --bg-2:color-mix(in srgb,var(--bg),#8a5a48 7%);
+  --ink-soft:color-mix(in srgb,var(--ink) 74%,var(--bg));
+  --rosa-soft:color-mix(in srgb,var(--rosa) 32%,#fff);
+  --rosa-mist:color-mix(in srgb,var(--rosa) 11%,#fff);
+  --lilas-soft:color-mix(in srgb,var(--lilas) 30%,#fff);
+  --lilas-mist:color-mix(in srgb,var(--lilas) 11%,#fff);
+  --line:color-mix(in srgb,var(--ink) 10%,transparent);
   --serif:"Fraunces", Georgia, serif;
   --sans:"Jost", "Segoe UI", system-ui, sans-serif;
   --script:"Pinyon Script", cursive;
   --gutter:clamp(16px,5vw,40px);
   --ease:cubic-bezier(.2,.8,.2,1);
-  --shadow:0 22px 44px -28px rgba(74,42,34,.45);
+  --shadow:0 22px 44px -28px color-mix(in srgb,var(--ink) 55%,transparent);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;overflow-x:hidden;
-  background-image:radial-gradient(rgba(74,42,34,.035) 1px,transparent 1px);background-size:6px 6px}
+  background-image:radial-gradient(color-mix(in srgb,var(--ink) 4%,transparent) 1px,transparent 1px);background-size:6px 6px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -46,62 +32,56 @@ section{padding:72px 0;position:relative}
 .eyebrow{font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-soft);display:flex;align-items:center;gap:8px}
 .h1,.h2{font-family:var(--serif);font-weight:700;letter-spacing:-.015em;line-height:1.05}
 .h2{font-size:clamp(30px,6.4vw,46px);margin:.3em 0 .45em}
+.h1 em,.h2 em{font-style:normal;color:var(--rosa-deep)}
+.inside .h2 em{color:var(--lilas-deep)}
 .lead{color:var(--ink-soft);font-size:clamp(15px,2vw,17px);max-width:560px}
 .center{text-align:center}.center .lead,.center .eyebrow{margin-left:auto;margin-right:auto;justify-content:center}
 .link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:1px}
 .link::after{content:"→"}
-/* fita tracejada rosa e lilás (topo e rodapé) */
 .tape{height:10px;background:repeating-linear-gradient(90deg,var(--rosa) 0 14px,var(--rosa-soft) 14px 22px,var(--lilas) 22px 36px,var(--lilas-soft) 36px 44px)}
-.gingham{background-color:var(--rosa-mist);background-image:repeating-linear-gradient(0deg,rgba(229,139,176,.42) 0 14px,transparent 14px 28px),repeating-linear-gradient(90deg,rgba(229,139,176,.42) 0 14px,transparent 14px 28px)}
-.gingham.lilas{background-color:var(--lilas-mist);background-image:repeating-linear-gradient(0deg,rgba(181,139,217,.4) 0 14px,transparent 14px 28px),repeating-linear-gradient(90deg,rgba(181,139,217,.4) 0 14px,transparent 14px 28px)}
+.gingham{background-color:var(--rosa-mist);background-image:repeating-linear-gradient(0deg,color-mix(in srgb,var(--rosa) 42%,transparent) 0 14px,transparent 14px 28px),repeating-linear-gradient(90deg,color-mix(in srgb,var(--rosa) 42%,transparent) 0 14px,transparent 14px 28px)}
 
-/* Botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .2s var(--ease),box-shadow .2s;text-align:center}
 .btn:hover{transform:translateY(-2px)}
 .btn::after{content:"›";font-size:18px;line-height:1}
-.btn-main{color:#fff;background:linear-gradient(180deg,#E27AA4,#C95A80);border:1.5px solid #B44C70;box-shadow:0 8px 0 -3px #A9466A,0 16px 26px -14px rgba(201,90,128,.8)}
+.btn-main{color:#fff;background:linear-gradient(180deg,var(--rosa),var(--rosa-deep));border:1.5px solid color-mix(in srgb,var(--rosa-deep) 88%,#000);box-shadow:0 8px 0 -3px color-mix(in srgb,var(--rosa-deep) 82%,#000),0 16px 26px -14px var(--rosa-deep)}
 .btn-line{color:var(--lilas-deep);border:2px solid var(--lilas-deep);background:#fff}
 .btn-block{width:100%}
-.btn-sm{min-height:40px;padding:0 16px;font-size:13px;box-shadow:0 5px 0 -2px #A9466A}
+.btn-sm{min-height:40px;padding:0 16px;font-size:13px;box-shadow:0 5px 0 -2px color-mix(in srgb,var(--rosa-deep) 82%,#000)}
 
-/* Topo */
-.top{position:sticky;top:0;z-index:40;background:rgba(251,246,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
 .brand{display:flex;align-items:center;gap:10px}
-.brand .mono{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--rosa-soft),var(--lilas-soft));border:1.5px solid #fff;box-shadow:0 0 0 1.5px var(--rosa);font-family:var(--script);font-size:24px;color:var(--rosa-deep);line-height:1}
+.brand .mono{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--rosa-soft),var(--lilas-soft));border:1.5px solid #fff;box-shadow:0 0 0 1.5px var(--rosa);font-family:var(--script);font-size:24px;color:var(--rosa-deep);line-height:1}
 .brand b{font-family:var(--serif);font-weight:600;font-size:21px}
 .nav{display:flex;gap:22px;font-size:14px;color:var(--ink-soft)}
 .nav a:hover{color:var(--rosa-deep)}
 @media (max-width:820px){.nav{display:none}}
 
-/* Hero */
 .hero{padding:44px 0 64px}
 .hero .wrap{display:grid;gap:40px;align-items:center}
 @media (min-width:900px){.hero .wrap{grid-template-columns:1fr 1fr}}
 .hero .h1{font-size:clamp(38px,8.6vw,64px);margin:16px 0 18px}
-.hero .h1 em{font-style:normal;color:var(--rosa-deep)}
 .hero .lead{margin-bottom:26px}
 .hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px}
 .spot{position:relative;max-width:470px;width:100%;margin:0 auto;padding:22px 0 0 22px}
 .spot .gingham{position:absolute;left:0;top:0;width:62%;height:56%;border-radius:6px;transform:rotate(-3deg)}
 .spot .frame{position:relative;background:#fff;border-radius:6px;padding:12px;box-shadow:var(--shadow);transform:rotate(1.5deg)}
-.spot .stage{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;background-color:var(--rosa-mist);background-image:radial-gradient(var(--rosa-soft) 22%,transparent 24%),radial-gradient(var(--lilas-soft) 16%,transparent 18%);background-size:34px 34px;background-position:0 0,17px 17px}
+.spot .stage{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;cursor:pointer;background-color:var(--rosa-mist);background-image:radial-gradient(var(--rosa-soft) 22%,transparent 24%),radial-gradient(var(--lilas-soft) 16%,transparent 18%);background-size:34px 34px;background-position:0 0,17px 17px}
 .spot .slide{position:absolute;inset:0;display:grid;place-items:center;padding:8%;opacity:0;transition:opacity .8s var(--ease)}
 .spot .slide.on{opacity:1}
 .spot .slide img{max-height:100%;object-fit:contain;filter:drop-shadow(0 10px 16px rgba(74,42,34,.18))}
 .spot .label{position:absolute;right:-10px;top:-6px;background:#FFFDF8;padding:10px 16px 12px;box-shadow:0 8px 18px -10px rgba(74,42,34,.5);transform:rotate(6deg);text-align:center;z-index:3;min-width:150px}
 .spot .label small{display:block;font-size:9px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
 .spot .label b{font-family:var(--serif);font-weight:600;font-size:17px}
-.spot .label::before{content:"";position:absolute;left:50%;top:-8px;width:56px;height:16px;margin-left:-28px;background:rgba(181,139,217,.45);transform:rotate(-4deg)}
+.spot .label::before{content:"";position:absolute;left:50%;top:-8px;width:56px;height:16px;margin-left:-28px;background:color-mix(in srgb,var(--lilas) 45%,transparent);transform:rotate(-4deg)}
 .dots{display:flex;justify-content:center;gap:6px;margin-top:14px}
 .dots button{width:8px;height:8px;border-radius:999px;background:var(--rosa-soft);transition:width .3s}
 .dots button.on{width:22px;background:var(--rosa-deep)}
 
-/* Por dentro de uma identidade */
 .band{background:linear-gradient(180deg,var(--lilas-soft),var(--rosa-soft));padding:56px 0}
 .inside{background:#FFFDF8;border-radius:28px;padding:clamp(26px,5vw,48px);box-shadow:var(--shadow);display:grid;gap:30px}
 @media (min-width:900px){.inside{grid-template-columns:.9fr 1.1fr;align-items:center}}
-.inside .h2 em{font-style:normal;color:var(--lilas-deep)}
 .inside .who{color:var(--ink-soft);font-size:15px;margin-bottom:16px}
 .inside .who b{color:var(--ink)}
 .collage{position:relative;aspect-ratio:1/1;max-width:460px;margin:0 auto;width:100%}
@@ -115,7 +95,6 @@ section{padding:72px 0;position:relative}
 .note.n1{left:0;top:2%}.note.n2{right:0;top:20%}.note.n3{left:36%;bottom:0}
 .note span{background:#FFFDF8;padding:2px 6px;border-radius:6px}
 
-/* Projetos */
 .projects{display:grid;gap:22px;margin-top:34px}
 @media (min-width:760px){.projects{grid-template-columns:repeat(3,1fr)}}
 .proj{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 16px 34px -26px rgba(74,42,34,.6);transition:transform .25s var(--ease);text-align:left;width:100%}
@@ -127,20 +106,17 @@ section{padding:72px 0;position:relative}
 .proj h3{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2;margin:4px 0 2px}
 .proj p{color:var(--ink-soft);font-size:14px;margin-bottom:12px}
 
-/* Mascotinhos */
 .mascot{display:grid;gap:30px;align-items:center}
 @media (min-width:860px){.mascot{grid-template-columns:1fr 1fr}}
-.mascot .h2 em{font-style:normal;color:var(--rosa-deep)}
 .mascot-art{border-radius:26px;background:linear-gradient(180deg,var(--rosa-mist),var(--rosa-soft));display:flex;justify-content:center;align-items:flex-end;gap:6%;padding:30px 20px 0;min-height:300px;overflow:hidden}
-.mascot-art img{height:min(300px,62vw);object-fit:contain;filter:drop-shadow(0 12px 14px rgba(74,42,34,.2))}
+.mascot-art img{height:min(300px,62vw);min-width:0;object-fit:contain;filter:drop-shadow(0 12px 14px rgba(74,42,34,.2))}
 
-/* Pacotes */
 .sum{color:var(--ink-soft);font-size:15px;margin:0 auto 6px}
 .sum b{color:var(--ink)}
 .plans{display:grid;gap:22px;margin-top:30px;align-items:start}
 @media (min-width:960px){.plans{grid-template-columns:repeat(3,1fr)}}
 .plan{position:relative;background:#fff;border-radius:26px;padding:28px 24px 26px;box-shadow:0 18px 36px -28px rgba(74,42,34,.6);border:1.5px solid transparent}
-.plan.best{border-color:var(--rosa);background:linear-gradient(180deg,#FFF8FA,#fff 40%)}
+.plan.best{border-color:var(--rosa);background:linear-gradient(180deg,var(--rosa-mist),#fff 40%)}
 .plan .ribbon{position:absolute;top:-12px;right:20px;background:var(--ink);color:#fff;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
 .plan small{font-size:10px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-soft)}
 .plan h3{font-family:var(--serif);font-weight:700;font-size:32px;line-height:1.1;margin:4px 0 8px}
@@ -151,18 +127,16 @@ section{padding:72px 0;position:relative}
 .plan li::before{content:"";flex:none;width:14px;height:8px;margin-top:6px;border-left:2px solid var(--rosa-deep);border-bottom:2px solid var(--rosa-deep);transform:rotate(-45deg)}
 .plan .price{font-family:var(--serif);font-weight:600;font-size:22px;margin-bottom:16px}
 .plan .price span{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ink-soft);margin-right:6px}
-.plan .see{display:block;text-align:center;margin-top:14px;font-size:13px}
+.plan .see{display:block;text-align:center;margin-top:14px}
 .plan .see .link{font-size:13px}
 
-/* Como funciona */
-.steps{display:grid;gap:14px;margin-top:30px}
+.steps{display:grid;gap:14px;margin-top:30px;text-align:left}
 @media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
 .step{background:var(--bg-2);border-radius:22px;padding:22px 24px}
 .step em{font-family:var(--script);font-style:normal;font-size:30px;color:var(--rosa-deep);line-height:1}
 .step b{display:block;font-family:var(--serif);font-weight:600;font-size:19px;margin:2px 0 4px}
 .step p{color:var(--ink-soft);font-size:14px}
 
-/* Rodapé */
 footer{border-top:1px solid var(--line);padding:40px 0 0}
 footer .brand{margin-bottom:18px}
 footer .wrap > a{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;margin:8px 0}
@@ -172,11 +146,10 @@ footer p{color:var(--ink-soft);font-size:13px;max-width:460px;margin:18px 0 34px
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 12px 30px -8px rgba(37,211,102,.6)}
 .wa svg{width:30px;height:30px}
 
-/* Página do projeto */
 .proj-view{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
 .proj-view.open{display:block;animation:fade .35s var(--ease)}
 @keyframes fade{from{opacity:0;transform:translateY(16px)}}
-.proj-view .bar{position:sticky;top:0;z-index:2;background:rgba(251,246,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.proj-view .bar{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .proj-view .bar .wrap{height:56px;display:flex;align-items:center;justify-content:space-between}
 .back{font-size:13px;font-weight:600;border-bottom:1.5px solid currentColor}
 .back::before{content:"← "}
@@ -197,307 +170,436 @@ footer p{color:var(--ink-soft);font-size:13px;max-width:460px;margin:18px 0 34px
 .piece div img{max-height:88%;max-width:88%;object-fit:contain}
 .piece div img.cover{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:cover}
 .piece span{display:block;font-size:13px;font-weight:600;margin-top:10px}
-.next{margin:44px 0 60px;border-radius:26px;padding:26px;background:var(--pbg);display:grid;gap:12px;justify-items:center;text-align:center}
+.next{margin:44px 0 60px;border-radius:26px;padding:26px;background:var(--pbg);display:grid;gap:12px;justify-items:center;text-align:center;width:100%}
 .next img{height:200px;object-fit:contain}
 .next h4{font-family:var(--serif);font-weight:600;font-size:24px}
 
 .rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{scroll-behavior:auto}}
-</style>
-</head>
-<body>
 
+/* ---------- Painel de edição (só aparece pra quem pode editar) ---------- */
+.ed-open{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
+.ed{position:fixed;z-index:80;right:0;bottom:0;width:min(440px,100%);height:min(78vh,760px);background:#fff;color:#2D211E;border-radius:22px 22px 0 0;box-shadow:0 -10px 50px -10px rgba(0,0,0,.35);display:flex;flex-direction:column;font:15px/1.45 "Jost",system-ui,sans-serif;transition:transform .3s var(--ease)}
+@media (min-width:900px){.ed{top:0;height:100vh;border-radius:0;box-shadow:-10px 0 50px -14px rgba(0,0,0,.35)}body.editing{padding-right:440px}body.editing .wa{right:456px}}
+.ed.min{transform:translateY(calc(100% - 64px))}
+.ed-head{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid #EEE4DF}
+.ed-head strong{font-family:"Fraunces",serif;font-size:18px;flex:1}
+.ed-head button{min-height:40px;padding:0 14px;border-radius:999px;font-weight:600;font-size:14px}
+.ed-save{background:var(--rosa-deep);color:#fff}
+.ed-save:disabled{opacity:.45;cursor:default}
+.ed-ghost{border:1.5px solid #E5D8D2}
+.ed-status{padding:6px 16px;font-size:13px;color:#7A6058;background:#FBF6F0;border-bottom:1px solid #EEE4DF}
+.ed-status.err{background:#FDECEC;color:#9B2C2C}
+.ed-tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;border-bottom:1px solid #EEE4DF;scrollbar-width:none}
+.ed-tabs::-webkit-scrollbar{display:none}
+.ed-tabs button{flex:none;padding:7px 14px;border-radius:999px;border:1.5px solid #E5D8D2;font-size:13px;font-weight:600}
+.ed-tabs button.on{background:#2D211E;border-color:#2D211E;color:#fff}
+.ed-body{flex:1;overflow-y:auto;padding:16px 16px 40px;-webkit-overflow-scrolling:touch}
+.ed label{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7A6058;margin:14px 0 5px}
+.ed input[type=text],.ed textarea,.ed select{width:100%;padding:10px 12px;border:1.5px solid #E5D8D2;border-radius:12px;font:inherit;font-size:16px;color:#2D211E;background:#fff}
+.ed textarea{min-height:84px;resize:vertical}
+.ed input:focus,.ed textarea:focus,.ed select:focus{outline:none;border-color:var(--rosa-deep)}
+.ed .hint{font-size:12.5px;color:#9A847C;margin-top:4px}
+.ed .row{display:flex;gap:10px;align-items:center}
+.ed .row > *{flex:1}
+.ed .chk{display:flex;align-items:center;gap:8px;font-size:14px;text-transform:none;letter-spacing:0;color:#2D211E;font-weight:500}
+.ed .chk input{width:18px;height:18px;accent-color:var(--rosa-deep)}
+.ed .card{border:1.5px solid #EEE4DF;border-radius:16px;padding:4px 14px 14px;margin-bottom:14px;background:#FFFCFA}
+.ed details.card{padding:0 14px}
+.ed details.card[open]{padding-bottom:14px}
+.ed summary{cursor:pointer;font-weight:600;padding:12px 0;display:flex;align-items:center;gap:8px;list-style:none}
+.ed summary::-webkit-details-marker{display:none}
+.ed summary::after{content:"+";margin-left:auto;color:var(--rosa-deep);font-size:20px;line-height:1}
+.ed details[open] > summary::after{content:"−"}
+.ed .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ed .tools button,.ed .add{padding:7px 12px;border-radius:999px;border:1.5px solid #E5D8D2;font-size:13px;font-weight:600}
+.ed .add{width:100%;padding:11px;border-style:dashed;margin-top:4px}
+.ed .danger{color:#B23B3B}
+.ed .img-field{display:flex;align-items:center;gap:10px;margin-top:6px}
+.ed .img-field img,.ed .img-field .noimg{width:58px;height:58px;flex:none;border-radius:10px;object-fit:contain;background:#F6EDE6;border:1px solid #EEE4DF}
+.ed .img-field .grow{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:6px}
+.ed .img-field input[type=text]{flex:1 1 100%}
+.ed .up{display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;background:#F6EDE6;font-size:13px;font-weight:600;cursor:pointer;position:relative;overflow:hidden}
+.ed .up input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.ed .colors{display:flex;flex-wrap:wrap;gap:8px}
+.ed input[type=color]{width:46px;height:40px;padding:2px;border:1.5px solid #E5D8D2;border-radius:10px;background:#fff;cursor:pointer}
+.ed .color-row{display:flex;align-items:center;gap:10px;margin-top:8px}
+.ed .color-row span{flex:1;font-size:14px}
+.ed .piece-ed{border-top:1px dashed #E5D8D2;padding-top:10px;margin-top:10px}
+.ed h4{font-family:"Fraunces",serif;font-size:17px;margin:18px 0 4px}
+</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.6.6-.9 1.4-.9 2.2.1 1 .5 2 1.1 2.8 1.2 1.7 2.7 3.1 4.6 3.9 1.5.6 2.1.6 2.9.5.5-.1 1.5-.6 1.7-1.2.2-.5.2-1 .1-1.2l-.4-.3z"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 2.8h10A4.2 4.2 0 0 1 21.2 7v10a4.2 4.2 0 0 1-4.2 4.2H7A4.2 4.2 0 0 1 2.8 17V7A4.2 4.2 0 0 1 7 2.8z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></symbol>
 </svg>
-
-<div class="tape" aria-hidden="true"></div>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio"><span class="mono">M</span><b>Mary Criativa</b></a>
-    <nav class="nav">
-      <a href="#projetos">Projetos</a>
-      <a href="#mascotinhos">Mascotinhos</a>
-      <a href="#pacotes">Pacotes</a>
-      <a href="#como">Como funciona</a>
-    </nav>
-    <a class="btn btn-main btn-sm" href="#pacotes">Ver pacotes</a>
-  </div>
-</header>
-
-<main id="inicio">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <p class="eyebrow rv">Festas com identidade <span style="color:var(--rosa)">✦</span></p>
-        <h1 class="h1 rv">Uma festa inteira contando <em>a mesma história.</em></h1>
-        <p class="lead rv">Identidade visual exclusiva para festas infantis: brasão, logotipo, monograma, mascotinho, estampas e papelaria, criados com carinho e direção de arte pra festa do seu filho.</p>
-        <div class="ctas rv">
-          <a class="btn btn-main" href="#pacotes">Quero a identidade da festa</a>
-          <a class="link" href="#projetos">Ver projetos</a>
-        </div>
-      </div>
-      <div class="rv">
-        <div class="spot">
-          <div class="gingham" aria-hidden="true"></div>
-          <div class="frame">
-            <button class="label" id="spotLabel" aria-label="Abrir projeto em destaque"><small>Projeto em destaque</small><b id="spotName"></b></button>
-            <div class="stage" id="spotStage"></div>
-          </div>
-        </div>
-        <div class="dots" id="spotDots" role="tablist" aria-label="Projetos em destaque"></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="band">
-    <div class="wrap">
-      <div class="inside rv">
-        <div>
-          <p class="eyebrow">Por dentro de uma identidade</p>
-          <h2 class="h2">Tudo combina. <em>Tudo conta a mesma história.</em></h2>
-          <p class="who" id="insideWho"></p>
-          <button class="link" id="insideOpen">Ver o projeto completo</button>
-        </div>
-        <div class="collage" id="collage"></div>
-      </div>
-    </div>
-  </div>
-
-  <section id="projetos">
-    <div class="wrap center">
-      <p class="eyebrow">Projetos</p>
-      <h2 class="h2">Algumas festas que já ganharam um universo próprio</h2>
-      <div class="projects" id="projects"></div>
-    </div>
-  </section>
-
-  <section id="mascotinhos" style="padding-top:20px">
-    <div class="wrap mascot">
-      <div class="rv">
-        <p class="eyebrow">Mascotinhos</p>
-        <h2 class="h2">O aniversariante vira <em>personagem da própria festa</em></h2>
-        <p class="lead">Um mascotinho exclusivo inspirado no aniversariante, com a roupinha do tema. Ele aparece no convite, nas tags, no painel e onde mais a festa pedir.</p>
-      </div>
-      <div class="mascot-art rv" id="mascotArt"></div>
-    </div>
-  </section>
-
-  <section id="pacotes" style="background:var(--bg-2)">
-    <div class="wrap">
-      <div class="center">
-        <p class="eyebrow">Pacotes</p>
-        <h2 class="h2">Como a Mary pode fazer parte da sua festa?</h2>
-        <p class="sum" id="sum"></p>
-        <p class="lead">Escolha o pacote, veja tudo o que está incluso e chame no WhatsApp pra reservar a sua data.</p>
-      </div>
-      <div class="plans" id="plans"></div>
-    </div>
-  </section>
-
-  <section id="como">
-    <div class="wrap center">
-      <p class="eyebrow">Como funciona</p>
-      <h2 class="h2">Do primeiro oi ao arquivo pronto</h2>
-      <div class="steps" id="steps" style="text-align:left"></div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <a class="brand" href="#inicio"><span class="mono">M</span><b>Mary Criativa</b></a>
-    <a class="js-ig" href="#" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><span id="igText">Instagram</span></a>
-    <a class="js-wa" href="#" target="_blank" rel="noopener" data-msg="Oi Mary! Vim pelo site."><svg><use href="#i-wa"/></svg><span id="waText">WhatsApp</span></a>
-    <p>Atendimento online para todo o Brasil. As artes com personagens são criações sob encomenda, para uso pessoal na festa de cada cliente. © <span id="year"></span> Mary Criativa.</p>
-  </div>
-  <div class="tape" aria-hidden="true"></div>
-</footer>
-
-<a class="wa js-wa" href="#" target="_blank" rel="noopener" data-msg="Oi Mary! Vim pelo site e quero a identidade visual da festa." aria-label="Falar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
-
-<div class="proj-view" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
-  <div class="bar"><div class="wrap"><button class="back" id="pvBack">Todos os projetos</button><a class="btn btn-main btn-sm" href="#pacotes" id="pvPlans">Ver pacotes</a></div></div>
-  <div class="wrap" id="pvBody"></div>
-</div>
-
-<script>
-/* =====================================================================
-   CONFIGURAÇÃO: troque pelos dados reais da Mary Criativa
-   ===================================================================== */
-const CONFIG = {
-  whatsapp: "5500000000000",            // só números: 55 + DDD + número
-  whatsappTexto: "(00) 0 0000-0000",
-  instagram: "marycriativa0"            // sem o @
-};
-
-/* PROJETOS: imagens em img/. "pacote" é opcional (ex.: "Pacote Encanto").
-   fundo: cor de fundo dos cards do projeto. pecas: [arquivo, legenda, "cover" se for foto/mockup] */
-const PROJETOS = [
-  { id: "estela", nome: "Estela, 1 aninho", tema: "Branca de Neve", pacote: "", fundo: "#FCEFEF",
-    capa: "img/estela-brasao.webp",
-    titulo: "Um conto de fadas para o primeiro aninho da Estela",
-    texto: "Laço vermelho, moldura dourada e os bichinhos da floresta: uma identidade delicada que leva a Branca de Neve pra cada detalhe da festa.",
-    cores: ["#C40000", "#E3B54A", "#BFD8F0", "#F6E7A6", "#FFFDF6"],
-    pecas: [["img/estela-brasao.webp", "Brasão com nome"], ["img/estela-brasao-inicial.webp", "Brasão com inicial"], ["img/estela-monograma.webp", "Monograma da inicial"], ["img/estela-mascotinho.webp", "Mascotinho exclusivo"]] },
-  { id: "bernard", nome: "Bernard Filho, 1 aninho", tema: "Safari", pacote: "", fundo: "#F1F3E8",
-    capa: "img/bernard-brasao.webp",
-    titulo: "Um safari em aquarela para o primeiro ano do Bernard",
-    texto: "Tons de sálvia e bege, laço suave e os animais em aquarela. Do brasão à caixinha de lembrança, todas as peças seguem o mesmo traço.",
-    cores: ["#8EA07A", "#B5C48C", "#E9DCC2", "#C99A55", "#FBF7EC"],
-    pecas: [["img/bernard-brasao.webp", "Brasão"], ["img/bernard-placa.webp", "Placa de boas-vindas", "cover"], ["img/bernard-caixinha.webp", "Caixinha de lembrança", "cover"], ["img/bernard-garrafinha.webp", "Garrafinha", "cover"], ["img/bernard-mochila.webp", "Mochilinha", "cover"]] },
-  { id: "joao", nome: "João Guilherme, 1 aninho", tema: "Jesusinho nas nuvens", pacote: "", fundo: "#EEF4FB",
-    capa: "img/joao-brasao.webp",
-    titulo: "Nuvens, arco-íris e muita fé no aninho do João Guilherme",
-    texto: "Azul bebê, nuvens fofinhas e o Jesusinho acompanhando o aniversariante. Uma identidade leve, cheia de significado pra família.",
-    cores: ["#3F80D6", "#BFD7EE", "#1E3A7B", "#EADBC6", "#FFFFFF"],
-    pecas: [["img/joao-brasao.webp", "Brasão"], ["img/joao-logotipo.webp", "Logotipo"], ["img/joao-mascotinho.webp", "Mascotinho exclusivo"]] }
-];
-
-/* Projeto da seção "Por dentro de uma identidade" (precisa ter 3 peças com foto) */
-const DESTAQUE = { id: "bernard", fotos: ["img/bernard-placa.webp", "img/bernard-caixinha.webp", "img/bernard-garrafinha.webp"] };
-
-/* Mascotinhos mostrados lado a lado */
-const MASCOTES = ["img/joao-mascotinho.webp", "img/estela-mascotinho.webp"];
-
-/* PACOTES: preco "340" mostra "a partir de R$ 340". Vazio não mostra preço. */
-const PACOTES = [
-  { id: "essencial", nome: "Essencial", preco: "340",
-    intro: "A opção essencial pra uma identidade personalizada, organizada e pronta pra festa toda.",
-    base: "", itens: ["Brasão principal", "Logotipo", "Paleta de cores", "Tipografia principal", "Elementos gráficos do tema", "2 estampas exclusivas", "Manual simples de aplicação"],
-    projeto: "estela" },
-  { id: "encanto", nome: "Encanto", preco: "", destaque: true,
-    intro: "Uma experiência mais completa, pra transformar um tema comum em uma festa única e cheia de personalidade.",
-    base: "Essencial", itens: ["Monograma da inicial", "Monograma da idade", "Mascotinho exclusivo", "Elementos gráficos personalizados", "3 estampas exclusivas", "Convite virtual interativo", "Save the date", "Cardápio personalizado", "2 artes para tags"],
-    projeto: "joao" },
-  { id: "completo", nome: "Completo", preco: "",
-    intro: "O projeto mais completo da Mary, pra uma festa impactante e planejada nos mínimos detalhes.",
-    base: "Encanto", itens: ["Brasão secundário", "4 estampas exclusivas", "Plaquinhas de mesa", "Arte para placa de boas-vindas", "Projeto da decoração", "4 artes para tags", "Arte para 5 caixinhas personalizadas"],
-    projeto: "bernard" }
-];
-
-const PASSOS = [
-  ["Conversa", "Vc chama no WhatsApp e conta o tema, o nome, a idade e a data da festa."],
-  ["Reserva", "Com o pacote escolhido e o pagamento confirmado, a sua data entra na agenda."],
-  ["Criação", "A Mary cria a identidade e as peças do pacote com todo o cuidado."],
-  ["Aprovação", "Vc recebe as artes principais pra aprovar e pedir os ajustes."],
-  ["Arquivo pronto", "Vc recebe tudo em alta resolução, pronto pra gráfica e pros fornecedores."]
-];
-
-/* ===================================================================== */
+<div id="app"></div>
+<script type="application/json" id="site-data">{"tituloPagina":"Mary Criativa | Identidade visual para festas infantis","marca":"Mary Criativa","inicial":"M","contato":{"whatsapp":"5500000000000","whatsappTexto":"(00) 0 0000-0000","instagram":"marycriativa0"},"cores":{"bg":"#FBF6F0","ink":"#4A2A22","rosa":"#E58BB0","rosaDeep":"#C95A80","lilas":"#B58BD9","lilasDeep":"#7E57AE"},"textos":{"heroEyebrow":"Festas com identidade ✦","heroTitulo":"Uma festa inteira contando","heroDestaque":"a mesma história.","heroSub":"Identidade visual exclusiva para festas infantis: brasão, logotipo, monograma, mascotinho, estampas e papelaria, criados com carinho e direção de arte pra festa do seu filho.","heroBotao":"Quero a identidade da festa","insideEyebrow":"Por dentro de uma identidade","insideTitulo":"Tudo combina.","insideDestaque":"Tudo conta a mesma história.","insideTexto":"do brasão à caixinha de lembrança, tudo no mesmo traço.","nota1":"cores que combinam","nota2":"elementos do tema","nota3":"aplicações na festa","projetosEyebrow":"Projetos","projetosTitulo":"Algumas festas que já ganharam um universo próprio","mascoteEyebrow":"Mascotinhos","mascoteTitulo":"O aniversariante vira","mascoteDestaque":"personagem da própria festa","mascoteTexto":"Um mascotinho exclusivo inspirado no aniversariante, com a roupinha do tema. Ele aparece no convite, nas tags, no painel e onde mais a festa pedir.","pacotesEyebrow":"Pacotes","pacotesTitulo":"Como a Mary pode fazer parte da sua festa?","pacotesTexto":"Escolha o pacote, veja tudo o que está incluso e chame no WhatsApp pra reservar a sua data.","comoEyebrow":"Como funciona","comoTitulo":"Do primeiro oi ao arquivo pronto","rodape":"Atendimento online para todo o Brasil. As artes com personagens são criações sob encomenda, para uso pessoal na festa de cada cliente."},"projetos":[{"id":"estela","nome":"Estela, 1 aninho","tema":"Branca de Neve","pacote":"","fundo":"#FCEFEF","capa":"/_blob/8635732a60936abc4b062c3bed91eec4","titulo":"Um conto de fadas para o primeiro aninho da Estela","texto":"Laço vermelho, moldura dourada e os bichinhos da floresta: uma identidade delicada que leva a Branca de Neve pra cada detalhe da festa.","cores":["#C40000","#E3B54A","#BFD8F0","#F6E7A6","#FFFDF6"],"pecas":[{"img":"/_blob/8635732a60936abc4b062c3bed91eec4","nome":"Brasão com nome","foto":false},{"img":"/_blob/dc28a3617867964122f907f972906fb2","nome":"Brasão com inicial","foto":false},{"img":"/_blob/4ef9672aa17b84c141345dcb519bbb93","nome":"Monograma da inicial","foto":false},{"img":"/_blob/49e3c622680684fc489148c1a3329c7e","nome":"Mascotinho exclusivo","foto":false}]},{"id":"bernard","nome":"Bernard Filho, 1 aninho","tema":"Safari","pacote":"","fundo":"#F1F3E8","capa":"/_blob/ce9d7698dd6fd8fec1b0d81722d2bffc","titulo":"Um safari em aquarela para o primeiro ano do Bernard","texto":"Tons de sálvia e bege, laço suave e os animais em aquarela. Do brasão à caixinha de lembrança, todas as peças seguem o mesmo traço.","cores":["#8EA07A","#B5C48C","#E9DCC2","#C99A55","#FBF7EC"],"pecas":[{"img":"/_blob/ce9d7698dd6fd8fec1b0d81722d2bffc","nome":"Brasão","foto":false},{"img":"/_blob/ae36677224f591511334cb65f09515f7","nome":"Placa de boas-vindas","foto":true},{"img":"/_blob/ee1c5e3202dba8a3148f21b0a1128de8","nome":"Caixinha de lembrança","foto":true},{"img":"/_blob/d5d37ef0b081a799cdf46e12bd726433","nome":"Garrafinha","foto":true},{"img":"/_blob/77611743510d63744319b66f9bf28543","nome":"Mochilinha","foto":true}]},{"id":"joao","nome":"João Guilherme, 1 aninho","tema":"Jesusinho nas nuvens","pacote":"","fundo":"#EEF4FB","capa":"/_blob/2a195279392ab1223decc31124b5d72c","titulo":"Nuvens, arco-íris e muita fé no aninho do João Guilherme","texto":"Azul bebê, nuvens fofinhas e o Jesusinho acompanhando o aniversariante. Uma identidade leve, cheia de significado pra família.","cores":["#3F80D6","#BFD7EE","#1E3A7B","#EADBC6","#FFFFFF"],"pecas":[{"img":"/_blob/2a195279392ab1223decc31124b5d72c","nome":"Brasão","foto":false},{"img":"/_blob/dc9572fc980e517b5c2bf4701c8e6379","nome":"Logotipo","foto":false},{"img":"/_blob/ed3a31d5e622777227117c129f1ae645","nome":"Mascotinho exclusivo","foto":false}]}],"destaque":{"projeto":"bernard","fotos":["/_blob/ae36677224f591511334cb65f09515f7","/_blob/ee1c5e3202dba8a3148f21b0a1128de8","/_blob/d5d37ef0b081a799cdf46e12bd726433"]},"mascotes":["/_blob/ed3a31d5e622777227117c129f1ae645","/_blob/49e3c622680684fc489148c1a3329c7e"],"pacotes":[{"id":"essencial","nome":"Essencial","preco":"340","intro":"A opção essencial pra uma identidade personalizada, organizada e pronta pra festa toda.","base":"","itens":["Brasão principal","Logotipo","Paleta de cores","Tipografia principal","Elementos gráficos do tema","2 estampas exclusivas","Manual simples de aplicação"],"projeto":"estela","destaque":false},{"id":"encanto","nome":"Encanto","preco":"","intro":"Uma experiência mais completa, pra transformar um tema comum em uma festa única e cheia de personalidade.","base":"Essencial","itens":["Monograma da inicial","Monograma da idade","Mascotinho exclusivo","Elementos gráficos personalizados","3 estampas exclusivas","Convite virtual interativo","Save the date","Cardápio personalizado","2 artes para tags"],"projeto":"joao","destaque":true},{"id":"completo","nome":"Completo","preco":"","intro":"O projeto mais completo da Mary, pra uma festa impactante e planejada nos mínimos detalhes.","base":"Encanto","itens":["Brasão secundário","4 estampas exclusivas","Plaquinhas de mesa","Arte para placa de boas-vindas","Projeto da decoração","4 artes para tags","Arte para 5 caixinhas personalizadas"],"projeto":"bernard","destaque":false}],"passos":[{"titulo":"Conversa","texto":"Vc chama no WhatsApp e conta o tema, o nome, a idade e a data da festa."},{"titulo":"Reserva","texto":"Com o pacote escolhido e o pagamento confirmado, a sua data entra na agenda."},{"titulo":"Criação","texto":"A Mary cria a identidade e as peças do pacote com todo o cuidado."},{"titulo":"Aprovação","texto":"Vc recebe as artes principais pra aprovar e pedir os ajustes."},{"titulo":"Arquivo pronto","texto":"Vc recebe tudo em alta resolução, pronto pra gráfica e pros fornecedores."}]}</script>
+<script id="site-js">
+/* O site inteiro é montado a partir dos dados em #site-data.
+   O painel "Editar site" muda esses dados e salva uma nova versão da página. */
 (() => {
   const $ = id => document.getElementById(id);
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const wa = msg => "https://wa.me/" + CONFIG.whatsapp + (msg ? "?text=" + encodeURIComponent(msg) : "");
-  const hasPrice = p => p !== "" && p != null && !isNaN(Number(String(p).replace(",", ".")));
-  const money = p => "R$ " + Number(String(p).replace(",", ".")).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
-  const byId = id => PROJETOS.find(p => p.id === id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const color = (c, d) => /^#[0-9a-f]{6}$/i.test(c || "") ? c : d;
+  const url = u => /^(img\/[\w.\-]+|\/_blob\/[\w\-]+|https:\/\/[^\s"'<>]+)$/.test(u || "") ? u : "";
+  const digits = s => String(s || "").replace(/\D/g, "");
+  const hasPrice = p => String(p || "").trim() !== "" && !isNaN(Number(String(p).replace(/\./g, "").replace(",", ".")));
+  const money = p => "R$ " + Number(String(p).replace(/\./g, "").replace(",", ".")).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
+  const slug = s => (String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "item") ;
 
-  // Destaque do topo (troca sozinho)
-  let cur = 0, timer;
-  $("spotStage").innerHTML = PROJETOS.map((p, i) => `<div class="slide${i ? "" : " on"}"><img src="${p.capa}" alt="Brasão ${esc(p.nome)}"></div>`).join("");
-  $("spotDots").innerHTML = PROJETOS.map((p, i) => `<button class="${i ? "" : "on"}" aria-label="${esc(p.nome)}"></button>`).join("");
-  const show = i => {
-    cur = (i + PROJETOS.length) % PROJETOS.length;
-    document.querySelectorAll("#spotStage .slide").forEach((s, k) => s.classList.toggle("on", k === cur));
-    document.querySelectorAll("#spotDots button").forEach((s, k) => s.classList.toggle("on", k === cur));
-    $("spotName").textContent = PROJETOS[cur].nome;
-  };
-  const auto = () => { clearInterval(timer); if (!matchMedia("(prefers-reduced-motion:reduce)").matches) timer = setInterval(() => show(cur + 1), 3800); };
-  $("spotDots").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { show([...b.parentNode.children].indexOf(b)); auto(); } });
-  $("spotLabel").addEventListener("click", () => openProj(PROJETOS[cur].id));
-  $("spotStage").addEventListener("click", () => openProj(PROJETOS[cur].id));
-  show(0); auto();
+  const ORIGINAL = JSON.parse($("site-data").textContent);
+  let S = JSON.parse(JSON.stringify(ORIGINAL));
+  try { const st = sessionStorage.getItem("mc-pending"); if (st) { S = JSON.parse(st); sessionStorage.removeItem("mc-pending"); S.__restored = true; } } catch (e) {}
 
-  // Por dentro de uma identidade
-  const D = byId(DESTAQUE.id);
-  $("insideWho").innerHTML = `<b>${esc(D.nome)}</b> · do brasão à caixinha de lembrança, tudo no mesmo traço.`;
-  $("collage").innerHTML = DESTAQUE.fotos.map((f, i) => `<div class="ph p${i + 1}"><img src="${f}" alt="" loading="lazy"></div>`).join("") +
-    `<span class="note n1"><i>01</i><span>cores que combinam</span></span><span class="note n2"><i>02</i><span>elementos do tema</span></span><span class="note n3"><i>03</i><span>aplicações na festa</span></span>`;
-  $("insideOpen").addEventListener("click", () => openProj(D.id));
+  const wa = msg => "https://wa.me/" + digits(S.contato.whatsapp) + (msg ? "?text=" + encodeURIComponent(msg) : "");
+  const byId = id => S.projetos.find(p => p.id === id);
+  const T = k => esc(S.textos[k]);
+  const img = (u, cls, alt) => url(u) ? `<img${cls ? ` class="${cls}"` : ""} src="${esc(url(u))}" alt="${esc(alt || "")}">` : "";
 
-  // Projetos
-  $("projects").innerHTML = PROJETOS.map(p => `
-    <button class="proj rv" data-proj="${p.id}" style="--pbg:${p.fundo}">
-      <div class="pic"><img src="${p.capa}" alt="" loading="lazy"></div>
-      <div class="info"><small>${esc(p.pacote || "Projeto")}</small><h3>${esc(p.nome)}</h3><p>${esc(p.tema)}</p><span class="link">Ver o projeto</span></div>
-    </button>`).join("");
-  $("projects").addEventListener("click", e => { const b = e.target.closest("[data-proj]"); if (b) openProj(b.dataset.proj); });
+  function applyVars() {
+    const c = S.cores, r = document.documentElement.style;
+    r.setProperty("--bg", color(c.bg, "#FBF6F0")); r.setProperty("--ink", color(c.ink, "#4A2A22"));
+    r.setProperty("--rosa", color(c.rosa, "#E58BB0")); r.setProperty("--rosa-deep", color(c.rosaDeep, "#C95A80"));
+    r.setProperty("--lilas", color(c.lilas, "#B58BD9")); r.setProperty("--lilas-deep", color(c.lilasDeep, "#7E57AE"));
+  }
+  const varsCss = () => { const c = S.cores; return `:root{--bg:${color(c.bg, "#FBF6F0")};--ink:${color(c.ink, "#4A2A22")};--rosa:${color(c.rosa, "#E58BB0")};--rosa-deep:${color(c.rosaDeep, "#C95A80")};--lilas:${color(c.lilas, "#B58BD9")};--lilas-deep:${color(c.lilasDeep, "#7E57AE")}}`; };
 
-  $("mascotArt").innerHTML = MASCOTES.map(m => `<img src="${m}" alt="Mascotinho exclusivo">`).join("");
-
-  // Pacotes
-  $("sum").innerHTML = PACOTES.map(p => `${esc(p.nome)}${hasPrice(p.preco) ? ` <b>a partir de ${money(p.preco)}</b>` : ""}`).join(" · ");
-  $("plans").innerHTML = PACOTES.map(p => {
-    const pr = byId(p.projeto);
-    return `<article class="plan rv${p.destaque ? " best" : ""}">
-      ${p.destaque ? `<span class="ribbon">Mais escolhido</span>` : ""}
-      <small>Identidade</small>
-      <h3>${esc(p.nome)}</h3>
-      <p class="intro">${esc(p.intro)}</p>
+  /* ---------------- Site ---------------- */
+  let cur = 0, timer, openId = null;
+  function render() {
+    applyVars();
+    document.title = S.tituloPagina || S.marca;
+    const brand = `<a class="brand" href="#inicio"><span class="mono">${esc(S.inicial)}</span><b>${esc(S.marca)}</b></a>`;
+    const D = byId(S.destaque.projeto);
+    $("app").innerHTML = `
+<div class="tape" aria-hidden="true"></div>
+<header class="top"><div class="wrap">${brand}
+  <nav class="nav"><a href="#projetos">Projetos</a><a href="#mascotinhos">Mascotinhos</a><a href="#pacotes">Pacotes</a><a href="#como">Como funciona</a></nav>
+  <a class="btn btn-main btn-sm" href="#pacotes">Ver pacotes</a></div></header>
+<main id="inicio">
+  <section class="hero"><div class="wrap">
+    <div>
+      <p class="eyebrow rv">${T("heroEyebrow")}</p>
+      <h1 class="h1 rv">${T("heroTitulo")} <em>${T("heroDestaque")}</em></h1>
+      <p class="lead rv">${T("heroSub")}</p>
+      <div class="ctas rv"><a class="btn btn-main" href="#pacotes">${T("heroBotao")}</a><a class="link" href="#projetos">Ver projetos</a></div>
+    </div>
+    ${S.projetos.length ? `<div class="rv"><div class="spot"><div class="gingham" aria-hidden="true"></div><div class="frame">
+      <button class="label" data-spot aria-label="Abrir projeto em destaque"><small>Projeto em destaque</small><b id="spotName"></b></button>
+      <div class="stage" data-spot>${S.projetos.map((p, i) => `<div class="slide${i ? "" : " on"}">${img(p.capa, "", "Brasão " + p.nome)}</div>`).join("")}</div>
+    </div></div><div class="dots" id="spotDots">${S.projetos.map((p, i) => `<button class="${i ? "" : "on"}" aria-label="${esc(p.nome)}"></button>`).join("")}</div></div>` : ""}
+  </div></section>
+  ${D ? `<div class="band"><div class="wrap"><div class="inside rv">
+    <div><p class="eyebrow">${T("insideEyebrow")}</p><h2 class="h2">${T("insideTitulo")} <em>${T("insideDestaque")}</em></h2>
+      <p class="who"><b>${esc(D.nome)}</b> · ${T("insideTexto")}</p><button class="link" data-proj="${esc(D.id)}">Ver o projeto completo</button></div>
+    <div class="collage">${S.destaque.fotos.slice(0, 3).map((f, i) => `<div class="ph p${i + 1}">${img(f, "", "")}</div>`).join("")}
+      <span class="note n1"><i>01</i><span>${T("nota1")}</span></span><span class="note n2"><i>02</i><span>${T("nota2")}</span></span><span class="note n3"><i>03</i><span>${T("nota3")}</span></span></div>
+  </div></div></div>` : ""}
+  <section id="projetos"><div class="wrap center">
+    <p class="eyebrow">${T("projetosEyebrow")}</p><h2 class="h2">${T("projetosTitulo")}</h2>
+    <div class="projects">${S.projetos.map(p => `<button class="proj rv" data-proj="${esc(p.id)}" style="--pbg:${color(p.fundo, "#FBF6F0")}">
+      <div class="pic">${img(p.capa, "", "")}</div><div class="info"><small>${esc(p.pacote || "Projeto")}</small><h3>${esc(p.nome)}</h3><p>${esc(p.tema)}</p><span class="link">Ver o projeto</span></div></button>`).join("")}</div>
+  </div></section>
+  ${S.mascotes.length ? `<section id="mascotinhos" style="padding-top:20px"><div class="wrap mascot">
+    <div class="rv"><p class="eyebrow">${T("mascoteEyebrow")}</p><h2 class="h2">${T("mascoteTitulo")} <em>${T("mascoteDestaque")}</em></h2><p class="lead">${T("mascoteTexto")}</p></div>
+    <div class="mascot-art rv">${S.mascotes.map(m => img(m, "", "Mascotinho exclusivo")).join("")}</div>
+  </div></section>` : ""}
+  <section id="pacotes" style="background:var(--bg-2)"><div class="wrap">
+    <div class="center"><p class="eyebrow">${T("pacotesEyebrow")}</p><h2 class="h2">${T("pacotesTitulo")}</h2>
+      <p class="sum">${S.pacotes.map(p => `${esc(p.nome)}${hasPrice(p.preco) ? ` <b>a partir de ${money(p.preco)}</b>` : ""}`).join(" · ")}</p>
+      <p class="lead">${T("pacotesTexto")}</p></div>
+    <div class="plans">${S.pacotes.map(p => { const pr = byId(p.projeto); return `<article class="plan rv${p.destaque ? " best" : ""}">
+      ${p.destaque ? `<span class="ribbon">Mais escolhido</span>` : ""}<small>Identidade</small><h3>${esc(p.nome)}</h3><p class="intro">${esc(p.intro)}</p>
       ${p.base ? `<span class="chip">Tudo do pacote ${esc(p.base)} +</span>` : ""}
-      <ul>${p.itens.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+      <ul>${p.itens.filter(Boolean).map(i => `<li>${esc(i)}</li>`).join("")}</ul>
       ${hasPrice(p.preco) ? `<p class="price"><span>a partir de</span>${money(p.preco)}</p>` : ""}
-      <a class="btn ${p.destaque ? "btn-main" : "btn-line"} btn-block" href="${wa(`Oi Mary! Quero o pacote ${p.nome} de identidade visual.`)}" target="_blank" rel="noopener">${hasPrice(p.preco) ? `Quero o ${esc(p.nome)}` : "Pedir orçamento"}</a>
-      ${pr ? `<span class="see"><button class="link" data-proj="${pr.id}">Ver um projeto: ${esc(pr.nome.split(",")[0])}</button></span>` : ""}
-    </article>`;
-  }).join("");
-  $("plans").addEventListener("click", e => { const b = e.target.closest("[data-proj]"); if (b) openProj(b.dataset.proj); });
+      <a class="btn ${p.destaque ? "btn-main" : "btn-line"} btn-block" href="${esc(wa(`Oi Mary! Quero o pacote ${p.nome} de identidade visual.`))}" target="_blank" rel="noopener">${hasPrice(p.preco) ? `Quero o ${esc(p.nome)}` : "Pedir orçamento"}</a>
+      ${pr ? `<span class="see"><button class="link" data-proj="${esc(pr.id)}">Ver um projeto: ${esc(pr.nome.split(",")[0])}</button></span>` : ""}
+    </article>`; }).join("")}</div>
+  </div></section>
+  <section id="como"><div class="wrap center"><p class="eyebrow">${T("comoEyebrow")}</p><h2 class="h2">${T("comoTitulo")}</h2>
+    <div class="steps">${S.passos.map((s, i) => `<div class="step rv"><em>${String(i + 1).padStart(2, "0")}</em><b>${esc(s.titulo)}</b><p>${esc(s.texto)}</p></div>`).join("")}</div>
+  </div></section>
+</main>
+<footer><div class="wrap">${brand}
+  <a href="https://instagram.com/${esc(S.contato.instagram.replace(/^@/, ""))}" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Instagram @${esc(S.contato.instagram.replace(/^@/, ""))}</a>
+  <a href="${esc(wa("Oi Mary! Vim pelo site."))}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp ${esc(S.contato.whatsappTexto)}</a>
+  <p>${T("rodape")} © ${new Date().getFullYear()} ${esc(S.marca)}.</p>
+</div><div class="tape" aria-hidden="true"></div></footer>
+<a class="wa" href="${esc(wa("Oi Mary! Vim pelo site e quero a identidade visual da festa."))}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<div class="proj-view${openId ? " open" : ""}" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+  <div class="bar"><div class="wrap"><button class="back" data-close>Todos os projetos</button><a class="btn btn-main btn-sm" href="#pacotes" data-close>Ver pacotes</a></div></div>
+  <div class="wrap" id="pvBody"></div>
+</div>`;
+    show(Math.min(cur, Math.max(0, S.projetos.length - 1)));
+    auto();
+    if (openId) fillProj(openId);
+    reveal();
+  }
 
-  $("steps").innerHTML = PASSOS.map(([t, d], i) => `<div class="step rv"><em>${String(i + 1).padStart(2, "0")}</em><b>${esc(t)}</b><p>${esc(d)}</p></div>`).join("");
+  function show(i) {
+    if (!S.projetos.length) return;
+    cur = (i + S.projetos.length) % S.projetos.length;
+    document.querySelectorAll(".stage .slide").forEach((s, k) => s.classList.toggle("on", k === cur));
+    document.querySelectorAll("#spotDots button").forEach((s, k) => s.classList.toggle("on", k === cur));
+    const n = $("spotName"); if (n) n.textContent = S.projetos[cur].nome;
+  }
+  function auto() { clearInterval(timer); if (S.projetos.length > 1 && !matchMedia("(prefers-reduced-motion:reduce)").matches) timer = setInterval(() => show(cur + 1), 3800); }
+  let io;
+  function reveal() {
+    io && io.disconnect();
+    io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .1 });
+    document.querySelectorAll("#app .rv").forEach(n => io.observe(n));
+  }
 
-  // Contato
-  document.querySelectorAll(".js-wa").forEach(a => a.href = wa(a.dataset.msg));
-  document.querySelectorAll(".js-ig").forEach(a => a.href = "https://instagram.com/" + CONFIG.instagram);
-  $("igText").textContent = "Instagram @" + CONFIG.instagram;
-  $("waText").textContent = "WhatsApp " + CONFIG.whatsappTexto;
-  $("year").textContent = new Date().getFullYear();
-
-  // Página do projeto
-  const pv = $("pv");
-  function openProj(id) {
-    const p = byId(id); if (!p) return;
-    const nx = PROJETOS[(PROJETOS.indexOf(p) + 1) % PROJETOS.length];
+  function fillProj(id) {
+    const p = byId(id); if (!p) { openId = null; return; }
+    const nx = S.projetos[(S.projetos.indexOf(p) + 1) % S.projetos.length];
+    const bg = color(p.fundo, "#FBF6F0");
     $("pvBody").innerHTML = `
-      <div class="pv-head" style="--pbg:${p.fundo}">
+      <div class="pv-head" style="--pbg:${bg}">
         <p class="eyebrow">Projeto${p.pacote ? " · " + esc(p.pacote) : ""}</p>
-        <h2 class="h2" id="pvTitle">${esc(p.nome)}</h2>
-        <p class="theme">${esc(p.tema)}</p>
-        <h3>${esc(p.titulo)}</h3>
-        <p>${esc(p.texto)}</p>
-        <div class="pal">${p.cores.map(c => `<i style="background:${c}"></i>`).join("")}</div>
-        <div class="pv-hero"><div><img src="${p.capa}" alt="Brasão ${esc(p.nome)}"></div></div>
+        <h2 class="h2" id="pvTitle">${esc(p.nome)}</h2><p class="theme">${esc(p.tema)}</p>
+        <h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p>
+        <div class="pal">${p.cores.map(c => `<i style="background:${color(c, "#ffffff")}"></i>`).join("")}</div>
+        <div class="pv-hero"><div>${img(p.capa, "", "Brasão " + p.nome)}</div></div>
       </div>
-      <div class="center" style="margin-top:40px">
-        <p class="eyebrow">O que foi criado</p>
-        <h2 class="h2">${p.pecas.length} peças da mesma história</h2>
-      </div>
-      <div class="pieces" style="--pbg:${p.fundo}">${p.pecas.map(([f, n, c]) => `<figure class="piece"><div><img class="${c || ""}" src="${f}" alt="${esc(n)}" loading="lazy"></div><span>${esc(n)}</span></figure>`).join("")}</div>
-      <div class="center" style="margin-top:30px"><a class="btn btn-main" href="${wa(`Oi Mary! Vi o projeto ${p.nome} e quero uma identidade assim pra minha festa.`)}" target="_blank" rel="noopener">Quero uma identidade assim</a></div>
-      <button class="next" data-next="${nx.id}" style="--pbg:${nx.fundo};width:100%">
-        <p class="eyebrow">Próximo projeto</p><img src="${nx.capa}" alt="" loading="lazy"><h4>${esc(nx.nome)}</h4><span class="link">Ver</span>
-      </button>`;
-    pv.classList.add("open"); pv.scrollTop = 0; document.body.style.overflow = "hidden";
-    if (location.hash !== "#projeto-" + id) history.pushState(null, "", "#projeto-" + id);
+      <div class="center" style="margin-top:40px"><p class="eyebrow">O que foi criado</p><h2 class="h2">${p.pecas.length} ${p.pecas.length === 1 ? "peça" : "peças"} da mesma história</h2></div>
+      <div class="pieces" style="--pbg:${bg}">${p.pecas.map(x => `<figure class="piece"><div>${img(x.img, x.foto ? "cover" : "", x.nome)}</div><span>${esc(x.nome)}</span></figure>`).join("")}</div>
+      <div class="center" style="margin-top:30px"><a class="btn btn-main" href="${esc(wa(`Oi Mary! Vi o projeto ${p.nome} e quero uma identidade assim pra minha festa.`))}" target="_blank" rel="noopener">Quero uma identidade assim</a></div>
+      ${nx && nx !== p ? `<button class="next" data-proj="${esc(nx.id)}" style="--pbg:${color(nx.fundo, "#FBF6F0")}"><p class="eyebrow">Próximo projeto</p>${img(nx.capa, "", "")}<h4>${esc(nx.nome)}</h4><span class="link">Ver</span></button>` : `<div style="height:60px"></div>`}`;
+  }
+  function openProj(id, fromPop) {
+    if (!byId(id)) return;
+    openId = id; fillProj(id);
+    const pv = $("pv"); pv.classList.add("open"); pv.scrollTop = 0; document.body.style.overflow = "hidden";
+    if (!fromPop && location.hash !== "#projeto-" + id) history.pushState(null, "", "#projeto-" + id);
   }
   function closeProj(fromPop) {
-    if (!pv.classList.contains("open")) return;
-    pv.classList.remove("open"); document.body.style.overflow = "";
+    if (!openId) return;
+    openId = null; $("pv").classList.remove("open"); document.body.style.overflow = "";
     if (!fromPop && location.hash.startsWith("#projeto-")) history.back();
   }
-  $("pvBody").addEventListener("click", e => { const b = e.target.closest("[data-next]"); if (b) openProj(b.dataset.next); });
-  $("pvBack").addEventListener("click", () => closeProj());
-  $("pvPlans").addEventListener("click", e => { e.preventDefault(); closeProj(); setTimeout(() => $("pacotes").scrollIntoView(), 50); });
-  addEventListener("popstate", () => location.hash.startsWith("#projeto-") ? openProj(location.hash.slice(9)) : closeProj(true));
-  document.addEventListener("keydown", e => { if (e.key === "Escape") closeProj(); });
-  if (location.hash.startsWith("#projeto-")) openProj(location.hash.slice(9));
+  document.addEventListener("click", e => {
+    if (e.target.closest(".ed")) return;
+    const pr = e.target.closest("[data-proj]"); if (pr) { e.preventDefault(); openProj(pr.dataset.proj); return; }
+    if (e.target.closest("[data-spot]") && S.projetos[cur]) { openProj(S.projetos[cur].id); return; }
+    const d = e.target.closest("#spotDots button"); if (d) { show([...d.parentNode.children].indexOf(d)); auto(); return; }
+    const c = e.target.closest("[data-close]");
+    if (c) { const toPlans = c.tagName === "A"; e.preventDefault(); closeProj(); if (toPlans) setTimeout(() => $("pacotes") && $("pacotes").scrollIntoView(), 60); }
+  });
+  addEventListener("popstate", () => location.hash.startsWith("#projeto-") ? openProj(location.hash.slice(9), true) : closeProj(true));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !e.target.closest(".ed")) closeProj(); });
 
-  // Entrada ao rolar
-  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .1 });
-  document.querySelectorAll(".rv").forEach(n => io.observe(n));
+  render();
+  if (location.hash.startsWith("#projeto-")) openProj(location.hash.slice(9), true);
+
+  /* ---------------- Painel de edição ---------------- */
+  const SKELETON = '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>';
+  const FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap">';
+  const ICONS = document.querySelector("body > svg") ? document.querySelector("body > svg").outerHTML : "";
+  const CSS = $("site-css").textContent, JS = $("site-js").textContent;
+  function buildDoc() {
+    const data = JSON.parse(JSON.stringify(S)); delete data.__restored;
+    const json = JSON.stringify(data).replace(/</g, "\\u003c");
+    return SKELETON + `<title>${esc(S.tituloPagina || S.marca)}</title>\n<meta name="description" content="${esc(S.textos.heroSub)}">\n` + FONTS +
+      `\n<style id="site-vars">${varsCss()}</style>\n<style id="site-css">${CSS}</style>\n${ICONS}\n<div id="app"></div>\n<script type="application/json" id="site-data">${json}<\/script>\n<script id="site-js">${JS}<\/script>\n</body></html>`;
+  }
+
+  let artifact = null, assets = null, dirty = false, tab = "textos", panel = null, rt;
+  if (window.claude && claude.use) {
+    (async () => {
+      try {
+        const [a, u] = await Promise.all([claude.use("artifact"), claude.use("user")]);
+        const can = u ? ((await u.canEdit()) ?? false) : false;
+        if (!a || !can) return;
+        artifact = a;
+        assets = await claude.use("assets");
+        const b = document.createElement("button");
+        b.className = "ed-open"; b.type = "button"; b.textContent = "✎ Editar site";
+        b.addEventListener("click", openEditor);
+        document.body.appendChild(b);
+        if (S.__restored) { openEditor(); setStatus("Alguém salvou antes de você, então a página recarregou. Suas alterações foram mantidas: confira e salve de novo.", true); markDirty(); }
+      } catch (e) {}
+    })();
+  }
+
+  function setStatus(msg, err) { const s = panel && panel.querySelector(".ed-status"); if (s) { s.textContent = msg; s.classList.toggle("err", !!err); } }
+  function markDirty() { dirty = true; if (panel) { panel.querySelector(".ed-save").disabled = false; setStatus("Alterações ainda não salvas. Clique em Salvar pra publicar."); } }
+  function changed(full) { markDirty(); clearTimeout(rt); rt = setTimeout(() => { render(); if (full) drawTab(); }, full ? 0 : 160); }
+  addEventListener("beforeunload", e => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+
+  const TABS = [["textos", "Textos"], ["contato", "Contato"], ["cores", "Cores"], ["pacotes", "Pacotes"], ["projetos", "Projetos"], ["mascotes", "Mascotinhos"], ["passos", "Passos"]];
+  function openEditor() {
+    if (!panel) {
+      panel = document.createElement("aside");
+      panel.className = "ed"; panel.setAttribute("aria-label", "Painel de edição");
+      panel.innerHTML = `<div class="ed-head"><strong>Editar site</strong><button class="ed-ghost" data-ed="min" type="button">Minimizar</button><button class="ed-save" data-ed="save" type="button" disabled>Salvar</button><button class="ed-ghost" data-ed="close" type="button" aria-label="Fechar">✕</button></div>
+        <div class="ed-status">Mexa nos campos e veja o site mudar na hora. Nada vai pro ar até vc clicar em Salvar.</div>
+        <div class="ed-tabs">${TABS.map(([k, n]) => `<button type="button" data-tab="${k}">${n}</button>`).join("")}</div><div class="ed-body"></div>`;
+      document.body.appendChild(panel);
+      panel.addEventListener("click", onPanelClick);
+      panel.addEventListener("input", onInput);
+      panel.addEventListener("change", onChange);
+      drawTab();
+    }
+    panel.hidden = false; panel.classList.remove("min"); document.body.classList.add("editing");
+    const ob = document.querySelector(".ed-open"); if (ob) ob.hidden = true;
+  }
+  function closeEditor() {
+    if (dirty && !confirm("Vc tem alterações não salvas. Fechar o painel mesmo assim? (Elas continuam aparecendo até vc recarregar a página.)")) return;
+    panel.hidden = true; document.body.classList.remove("editing");
+    const ob = document.querySelector(".ed-open"); if (ob) ob.hidden = false;
+  }
+
+  /* campos: data-k="caminho.no.estado" */
+  const get = path => path.split(".").reduce((o, k) => o == null ? o : o[k], S);
+  function set(path, v) { const ks = path.split("."); const last = ks.pop(); const o = ks.reduce((o, k) => o[k], S); o[last] = v; }
+  const f = (label, path, opts = {}) => {
+    const v = get(path) ?? "";
+    const input = opts.area ? `<textarea data-k="${path}"${opts.lines ? ' data-lines="1"' : ""}>${esc(opts.lines ? v.join("\n") : v)}</textarea>`
+      : `<input type="text" data-k="${path}" value="${esc(v)}"${opts.ph ? ` placeholder="${esc(opts.ph)}"` : ""}>`;
+    return `<label>${label}</label>${input}${opts.hint ? `<p class="hint">${opts.hint}</p>` : ""}`;
+  };
+  const colorF = (label, path) => `<div class="color-row"><input type="color" data-k="${path}" value="${esc(color(get(path), "#ffffff"))}"><span>${label}</span></div>`;
+  const imgF = (label, path, opts = {}) => {
+    const v = get(path) || "";
+    return `${label ? `<label>${label}</label>` : ""}<div class="img-field">${url(v) ? `<img src="${esc(url(v))}" alt="">` : `<span class="noimg"></span>`}
+      <div class="grow">${assets ? `<span class="up">Trocar imagem<input type="file" accept="image/*" data-up="${path}"></span>` : ""}${opts.remove ? `<button type="button" class="danger" data-act="${opts.remove}" style="padding:7px 12px;border-radius:999px;border:1.5px solid #E5D8D2;font-size:13px;font-weight:600">Remover</button>` : ""}</div></div>`;
+  };
+  const tools = (kind, i, n) => `<div class="tools">${i > 0 ? `<button type="button" data-act="up:${kind}:${i}">↑ Subir</button>` : ""}${i < n - 1 ? `<button type="button" data-act="down:${kind}:${i}">↓ Descer</button>` : ""}<button type="button" class="danger" data-act="del:${kind}:${i}">Remover</button></div>`;
+
+  function drawTab() {
+    if (!panel) return;
+    panel.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+    const body = panel.querySelector(".ed-body"); const scroll = body.scrollTop; let h = "";
+    const opts = (sel, withNone) => (withNone ? `<option value="">Nenhum</option>` : "") + S.projetos.map(p => `<option value="${esc(p.id)}"${p.id === sel ? " selected" : ""}>${esc(p.nome)}</option>`).join("");
+    if (tab === "textos") {
+      h = `<h4>Marca</h4>${f("Nome da marca", "marca")}${f("Letra do círculo", "inicial")}${f("Título da aba do navegador", "tituloPagina")}
+        <h4>Topo</h4>${f("Frase pequena", "textos.heroEyebrow")}${f("Título", "textos.heroTitulo")}${f("Parte do título em destaque (cor rosa)", "textos.heroDestaque")}${f("Texto", "textos.heroSub", { area: 1 })}${f("Botão", "textos.heroBotao")}
+        <h4>Por dentro de uma identidade</h4>${f("Frase pequena", "textos.insideEyebrow")}${f("Título", "textos.insideTitulo")}${f("Destaque (cor lilás)", "textos.insideDestaque")}${f("Texto depois do nome do projeto", "textos.insideTexto")}${f("Anotação 01", "textos.nota1")}${f("Anotação 02", "textos.nota2")}${f("Anotação 03", "textos.nota3")}
+        <h4>Projetos</h4>${f("Frase pequena", "textos.projetosEyebrow")}${f("Título", "textos.projetosTitulo")}
+        <h4>Mascotinhos</h4>${f("Frase pequena", "textos.mascoteEyebrow")}${f("Título", "textos.mascoteTitulo")}${f("Destaque (cor rosa)", "textos.mascoteDestaque")}${f("Texto", "textos.mascoteTexto", { area: 1 })}
+        <h4>Pacotes</h4>${f("Frase pequena", "textos.pacotesEyebrow")}${f("Título", "textos.pacotesTitulo")}${f("Texto", "textos.pacotesTexto", { area: 1 })}
+        <h4>Como funciona</h4>${f("Frase pequena", "textos.comoEyebrow")}${f("Título", "textos.comoTitulo")}
+        <h4>Rodapé</h4>${f("Texto do rodapé", "textos.rodape", { area: 1 })}`;
+    } else if (tab === "contato") {
+      h = `${f("WhatsApp (só números, com 55 e DDD)", "contato.whatsapp", { ph: "5565999999999", hint: "Ex.: 5565999999999. É pra esse número que todos os botões mandam a mensagem." })}
+        ${f("WhatsApp como aparece no rodapé", "contato.whatsappTexto", { ph: "(65) 9 9999-9999" })}
+        ${f("Instagram (sem o @)", "contato.instagram")}`;
+    } else if (tab === "cores") {
+      h = `<p class="hint" style="margin:0 0 6px">Os tons mais clarinhos (fundos, faixa xadrez) saem sozinhos dessas cores.</p>
+        ${colorF("Fundo do site", "cores.bg")}${colorF("Texto e títulos", "cores.ink")}${colorF("Rosa", "cores.rosa")}${colorF("Rosa escuro (botões e destaques)", "cores.rosaDeep")}${colorF("Lilás", "cores.lilas")}${colorF("Lilás escuro", "cores.lilasDeep")}
+        <div class="tools"><button type="button" data-act="resetCores">Voltar às cores originais</button></div>`;
+    } else if (tab === "pacotes") {
+      h = S.pacotes.map((p, i) => `<details class="card"${p.__open ? " open" : ""} data-open="pacotes:${i}"><summary>${esc(p.nome || "Pacote sem nome")}${hasPrice(p.preco) ? ` · ${money(p.preco)}` : ""}</summary>
+        ${f("Nome", `pacotes.${i}.nome`)}${f("Preço", `pacotes.${i}.preco`, { ph: "340", hint: "Só o número. Deixe vazio pra não mostrar preço (o botão vira \"Pedir orçamento\")." })}
+        ${f("Descrição", `pacotes.${i}.intro`, { area: 1 })}${f("\"Tudo do pacote...\" (deixe vazio pra esconder)", `pacotes.${i}.base`)}
+        ${f("Itens (um por linha)", `pacotes.${i}.itens`, { area: 1, lines: 1 })}
+        <label class="chk"><input type="checkbox" data-k="pacotes.${i}.destaque"${p.destaque ? " checked" : ""}> Mostrar selo "Mais escolhido"</label>
+        <label>Projeto de exemplo</label><select data-k="pacotes.${i}.projeto">${opts(p.projeto, true)}</select>
+        ${tools("pacotes", i, S.pacotes.length)}</details>`).join("") + `<button type="button" class="add" data-act="addPacote">+ Adicionar pacote</button>`;
+    } else if (tab === "projetos") {
+      h = `<div class="card"><h4 style="margin-top:12px">Seção "Por dentro de uma identidade"</h4><label>Projeto mostrado</label><select data-k="destaque.projeto">${opts(S.destaque.projeto, true)}</select>
+          ${[0, 1, 2].map(k => imgF(`Foto ${k + 1}`, `destaque.fotos.${k}`)).join("")}</div>` +
+        S.projetos.map((p, i) => `<details class="card"${p.__open ? " open" : ""} data-open="projetos:${i}"><summary>${url(p.capa) ? `<img src="${esc(url(p.capa))}" alt="" style="width:30px;height:30px;object-fit:contain">` : ""}${esc(p.nome || "Projeto sem nome")}</summary>
+          ${f("Nome (aparece nos cards)", `projetos.${i}.nome`)}${f("Tema", `projetos.${i}.tema`)}${f("Pacote (opcional, ex.: Pacote Encanto)", `projetos.${i}.pacote`)}
+          ${imgF("Capa (brasão)", `projetos.${i}.capa`)}
+          ${f("Título da página do projeto", `projetos.${i}.titulo`)}${f("Texto da página do projeto", `projetos.${i}.texto`, { area: 1 })}
+          <label>Cor de fundo do card</label><div class="colors"><input type="color" data-k="projetos.${i}.fundo" value="${esc(color(p.fundo, "#FBF6F0"))}"></div>
+          <label>Paleta do projeto</label><div class="colors">${p.cores.map((c, k) => `<input type="color" data-k="projetos.${i}.cores.${k}" value="${esc(color(c, "#ffffff"))}">`).join("")}</div>
+          <h4>Peças criadas</h4>${p.pecas.map((x, k) => `<div class="piece-ed">${imgF("", `projetos.${i}.pecas.${k}.img`, { remove: `delPeca:${i}:${k}` })}${f("Legenda", `projetos.${i}.pecas.${k}.nome`)}
+            <label class="chk"><input type="checkbox" data-k="projetos.${i}.pecas.${k}.foto"${x.foto ? " checked" : ""}> É foto ou mockup (preenche o quadrinho)</label></div>`).join("")}
+          <button type="button" class="add" data-act="addPeca:${i}">+ Adicionar peça</button>
+          ${tools("projetos", i, S.projetos.length)}</details>`).join("") + `<button type="button" class="add" data-act="addProjeto">+ Adicionar projeto</button>`;
+    } else if (tab === "mascotes") {
+      h = S.mascotes.map((m, i) => `<div class="card">${imgF(`Mascotinho ${i + 1}`, `mascotes.${i}`, { remove: `delMascote:${i}` })}</div>`).join("") + `<button type="button" class="add" data-act="addMascote">+ Adicionar mascotinho</button>`;
+    } else if (tab === "passos") {
+      h = S.passos.map((s, i) => `<div class="card">${f(`Passo ${i + 1}: título`, `passos.${i}.titulo`)}${f("Texto", `passos.${i}.texto`, { area: 1 })}${tools("passos", i, S.passos.length)}</div>`).join("") + `<button type="button" class="add" data-act="addPasso">+ Adicionar passo</button>`;
+    }
+    if (!assets && /projetos|mascotes/.test(tab)) h = `<p class="hint" style="margin:0 0 10px">Trocar imagens não está disponível nesta visualização.</p>` + h;
+    body.innerHTML = h; body.scrollTop = scroll;
+    body.querySelectorAll("details[data-open]").forEach(d => d.addEventListener("toggle", () => { const [k, i] = d.dataset.open.split(":"); S[k][i].__open = d.open; }));
+  }
+
+  function onInput(e) {
+    const el = e.target, k = el.dataset.k; if (!k || el.type === "checkbox" || el.tagName === "SELECT") return;
+    set(k, el.dataset.lines ? el.value.split("\n").map(s => s.trim()).filter(Boolean) : el.value);
+    changed(false);
+  }
+  function onChange(e) {
+    const el = e.target;
+    if (el.dataset.up) return upload(el);
+    const k = el.dataset.k; if (!k) return;
+    if (el.type === "checkbox") { set(k, el.checked); changed(true); }
+    else if (el.tagName === "SELECT") { set(k, el.value); changed(true); }
+    else if (el.dataset.lines) { set(k, el.value.split("\n").map(s => s.trim()).filter(Boolean)); changed(false); }
+  }
+  async function upload(el) {
+    const file = el.files && el.files[0]; if (!file || !assets) return;
+    if (file.size > 20 * 1024 * 1024) { setStatus("Essa imagem passou de 20 MB. Diminua e tente de novo.", true); return; }
+    setStatus("Enviando imagem...");
+    try { const r = await assets.upload(file); set(el.dataset.up, r.url); changed(true); setStatus("Imagem enviada. Clique em Salvar pra publicar."); }
+    catch (err) {
+      const m = { too_large: "A imagem é grande demais.", unsupported_type: "Esse tipo de arquivo não é aceito. Use JPG, PNG ou WEBP.", quota_or_state: "O espaço de imagens do site está cheio.", rate_limited: "Muitos envios seguidos. Espere um pouco e tente de novo." };
+      setStatus(m[err && err.code] || "Não deu pra enviar a imagem agora. Tente de novo.", true);
+    }
+  }
+  const move = (arr, i, d) => { const j = i + d; if (j < 0 || j >= arr.length) return; [arr[i], arr[j]] = [arr[j], arr[i]]; };
+  function uniqueId(name) { let id = slug(name), n = 2; while (S.projetos.some(p => p.id === id)) id = slug(name) + "-" + n++; return id; }
+  function onPanelClick(e) {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.tab) { tab = b.dataset.tab; drawTab(); return; }
+    const ed = b.dataset.ed;
+    if (ed === "min") { panel.classList.toggle("min"); b.textContent = panel.classList.contains("min") ? "Abrir" : "Minimizar"; return; }
+    if (ed === "close") return closeEditor();
+    if (ed === "save") return save();
+    const act = b.dataset.act; if (!act) return;
+    const [a, x, y] = act.split(":");
+    const L = { pacotes: S.pacotes, projetos: S.projetos, passos: S.passos };
+    if (a === "up" || a === "down") move(L[x], +y, a === "up" ? -1 : 1);
+    else if (a === "del") {
+      const it = L[x][+y], nome = (it && (it.nome || it.titulo)) || "este item";
+      if (!confirm(`Remover "${nome}"?`)) return;
+      L[x].splice(+y, 1);
+      if (x === "projetos") { if (S.destaque.projeto === it.id) S.destaque.projeto = ""; S.pacotes.forEach(p => { if (p.projeto === it.id) p.projeto = ""; }); if (openId === it.id) closeProj(); }
+    }
+    else if (a === "addPacote") S.pacotes.push({ id: "pacote-" + Date.now(), nome: "Novo pacote", preco: "", intro: "", base: "", itens: [], projeto: "", destaque: false, __open: true });
+    else if (a === "addProjeto") S.projetos.push({ id: uniqueId("projeto"), nome: "Novo projeto", tema: "", pacote: "", fundo: "#FBF6F0", capa: "", titulo: "", texto: "", cores: ["#E58BB0", "#F9DCE6", "#B58BD9", "#ECE1F7", "#FFFFFF"], pecas: [], __open: true });
+    else if (a === "addPeca") S.projetos[+x].pecas.push({ img: "", nome: "Nova peça", foto: false });
+    else if (a === "delPeca") S.projetos[+x].pecas.splice(+y, 1);
+    else if (a === "addMascote") S.mascotes.push("");
+    else if (a === "delMascote") S.mascotes.splice(+x, 1);
+    else if (a === "addPasso") S.passos.push({ titulo: "Novo passo", texto: "" });
+    else if (a === "resetCores") S.cores = JSON.parse(JSON.stringify(ORIGINAL.cores));
+    else return;
+    changed(true);
+  }
+
+  let saving = false;
+  async function save() {
+    if (saving || !artifact) return;
+    saving = true; const btn = panel.querySelector(".ed-save"); btn.disabled = true; btn.textContent = "Salvando...";
+    setStatus("Salvando e publicando o site...");
+    S.projetos.forEach(p => delete p.__open); S.pacotes.forEach(p => delete p.__open);
+    const html = buildDoc();
+    try { sessionStorage.setItem("mc-pending", JSON.stringify(S)); } catch (e) {}
+    try {
+      try { await artifact.publish({ "index.html": html }); }
+      catch (err) { if (err && (err.code === "capability_disabled" || err.code === "capability_removed")) await artifact.publish(html); else throw err; }
+      try { sessionStorage.removeItem("mc-pending"); } catch (e) {}
+      dirty = false; btn.textContent = "Salvar"; setStatus("Salvo! O site já está atualizado pra todo mundo.");
+    } catch (err) {
+      const code = err && err.code;
+      btn.textContent = "Salvar";
+      if (code === "conflict") { setStatus("Alguém salvou outra versão agora há pouco. A página vai recarregar com as suas alterações guardadas."); return; }
+      try { sessionStorage.removeItem("mc-pending"); } catch (e) {}
+      const m = { not_writer: "Vc não tem permissão pra salvar este site.", not_granted: "Salvar não está liberado nesta visualização.", too_large: "O site ficou grande demais pra salvar.", rate_limited: "Muitos salvamentos seguidos. Espere um minutinho e salve de novo." };
+      setStatus(m[code] || "Não deu pra salvar agora. Tente de novo em instantes.", true);
+      btn.disabled = false;
+    } finally { saving = false; }
+  }
 })();
 </script>
-</body>
-</html>
+</body></html>

@@ -62,12 +62,8 @@ Para mudar o tema ou os dados de exemplo, edite `gerar_pack.py` (cores, `NOME`, 
 
 ## Site de identidade visual para festas infantis
 
-Fica em `identidade/index.html` (abre em `/identidade/`). Estrutura inspirada no site de referência (topo com projeto em destaque, "por dentro de uma identidade", projetos, mascotinhos, pacotes e como funciona), em off-white com rosa e lilás e com as artes da Mary em `identidade/img/`.
+Fica em `identidade/index.html` e está publicado como artifact (https://claude.ai/artifact/W2fKbGQbqWd1QUJ5x3vRaF). Estrutura inspirada no site de referência, em off-white com rosa e lilás e com as artes da Mary.
 
-Tudo se edita no fim do arquivo:
+**Painel de edição:** quem é dona do artifact vê o botão "✎ Editar site" no canto da página. Dá pra mudar textos, contato, cores, pacotes e preços, projetos (com troca de imagens), mascotinhos e passos, com prévia na hora. "Salvar" publica uma nova versão do site. Clientes não veem o botão.
 
-- `CONFIG`: WhatsApp e Instagram.
-- `PROJETOS`: cada festa (nome, tema, cores, texto e as peças com as imagens). Cada projeto abre numa página própria dentro do site. O campo `pacote` é opcional (ex.: "Pacote Encanto").
-- `DESTAQUE` e `MASCOTES`: imagens da seção "Por dentro de uma identidade" e dos mascotinhos.
-- `PACOTES`: com `preco: "340"` aparece "a partir de R$ 340". Vazio não mostra preço e o botão vira "Pedir orçamento".
-- `PASSOS`: o passo a passo de como funciona.
+Todo o conteúdo fica no bloco `<script type="application/json" id="site-data">` dentro do `index.html`. As imagens do site publicado ficam no armazenamento do artifact (endereços `/_blob/...`); as originais estão em `identidade/img/`. Se o site for editado pelo painel, esta cópia do repositório fica desatualizada até ser puxada de novo do artifact.
